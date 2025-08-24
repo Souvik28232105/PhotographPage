@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.main_box{
+    background-image: url(photo.jpg);
+    height: 100vh;
+    background-size: cover;
+}
+
+.btn_one{
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    position: absolute;
+    left: 16px;
+    line-height:60px;
+    cursor: pointer;
+}
+
+.sidebar_menue{
+    position: fixed;
+    left: -300px; 
+    height: 100vh;
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+}
+
+.sidebar_menue .logo{
+    position: absolute;
+    width : 100%;
+    line-height:60px ;
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.5)
+}
+
+.sidebar_menue .logo a{
+    position: absolute;
+    color: aliceblue;
+    left: 50px;
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.sidebar_menue .btn_two{
+    color: gray;
+    font-size: 20px;
+    font-weight: 60;
+    position: absolute;
+    left: 230px;
+    opacity: 0.1; 
+   cursor: pointer;
+}
+
+.sidebar_menue .menue{
+    position: absolute;
+    width : 100%;
+    top: 80px;
+}
+
+.sidebar_menue .menue li{
+    margin-top: 2px;
+    padding: 8px 20px;    
+}
+
+.sidebar_menue .menue li i,a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.sidebar_menue .menue i{
+    padding: 8px;
+}
+
+.sidebar_menue .social_media{
+    position: absolute;
+    left: 25%;
+    bottom: 50px;
+}
+
+.sidebar_menue .social_media i{
+    color: antiquewhite;
+    opacity: 0.6;
+    padding: 0 5px;
+}
+
+#check{
+    display: none;
+}
+
+.sidebar_menue .menue li:hover{
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.5)
+}
+
+.btn_one i:hover{
+    font-size: 40px;    
+}
+
+.btn_two i:hover{
+    font-size: 30px;
+}
+
+.sidebar_menue .social_media i:hover{
+    opacity: 1;
+    transform: scale(1);
+}
+
+#check:checked~ .sidebar_menue{
+    left: 0;
+}
+
+#check:checked~ .btn_one{
+    opacity: 0;
+}
